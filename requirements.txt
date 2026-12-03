@@ -1,0 +1,5 @@
+python-telegram-bot
+python-dotenv
+langchain-google-genai
+langgraph
+pypdf
