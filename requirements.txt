@@ -1,4 +1,4 @@
-python-telegram-bot
+python-telegram-bot[webhooks]>=20,<23
 python-dotenv
 langchain-google-genai
 langgraph
