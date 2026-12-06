@@ -39,13 +39,15 @@ Render| Deployment
 Project Architecture
 
 AI_RESUME_ANALYZER_TELEGRAM_CHATBOT/
+
 │
 ├── agent/
-
 │   ├── graph.py
 
 │   ├── nodes.py
+
 │   └── states.py
+
 │
 ├── bot/
 │   ├── handlers.py
