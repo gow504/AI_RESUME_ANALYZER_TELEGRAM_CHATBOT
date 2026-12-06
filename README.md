@@ -42,6 +42,7 @@ AI_RESUME_ANALYZER_TELEGRAM_CHATBOT/
 
 │
 ├── agent/
+
 │   ├── graph.py
 
 │   ├── nodes.py
@@ -53,11 +54,14 @@ AI_RESUME_ANALYZER_TELEGRAM_CHATBOT/
 │   ├── handlers.py
 │   └── states.py
 │
+
 ├── database/
 │   └── db.py
+
 │
 ├── prompts/
 │   └── RESUME_ANALYSIS_PROMPT.py
+
 │
 ├── services/
 │   ├── keyword_analyzer.py
@@ -65,6 +69,7 @@ AI_RESUME_ANALYZER_TELEGRAM_CHATBOT/
 │   ├── recommendation.py
 │   ├── resume_analyzer.py
 │   └── scoring_engine.py
+
 │
 ├── app.py
 ├── config.py
